@@ -1,0 +1,16 @@
+# Node dependencies
+node_modules/
+
+# Serverless build output
+.serverless/
+.webpack/
+
+# Logs
+logs/
+*.log
+
+# Environment files (if you create them later)
+.env
+
+# IDE / editor files
+.vscode/
